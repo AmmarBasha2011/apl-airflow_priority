@@ -1,0 +1,20 @@
+{
+  "name": "airflow_priority",
+  "package": "airflow-priority",
+  "version": "1.0.0",
+  "title": "مكتبة airflow_priority — مكتبة airflow_priority للغة APL للغة APL",
+  "description": "مكتبة airflow_priority للغة APL. كلمات عربية للغة APL تلف حزمة airflow_priority.",
+  "entry": "airflow_priority_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "airflow-priority"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "airflow_priority"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-airflow_priority"
+}
